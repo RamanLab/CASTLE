@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "CASTLE"
+type: software
+abstract: "A browsable database of synthetic lethal genes and reactions predicted from the metabolic networks of more than 100 organisms, many of them pathogens."
+authors:
+  - given-names: "Vimaladhasan"
+    family-names: "Senthamizhan"
+  - given-names: "Sunanda"
+    family-names: "Subramaniam"
+  - given-names: "Arjun"
+    family-names: "Raghavan"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/CASTLE"
+url: "https://ramanlab.github.io/software/castle/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "CASTLE: A database of synthetic lethal sets predicted from genome-scale metabolic networks"
+  authors:
+    - given-names: "Vimaladhasan"
+      family-names: "Senthamizhan"
+    - given-names: "Sunanda"
+      family-names: "Subramaniam"
+    - given-names: "Arjun"
+      family-names: "Raghavan"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "bioRxiv"
+  year: 2021
+  doi: "10.1101/2021.02.08.430024"
+
